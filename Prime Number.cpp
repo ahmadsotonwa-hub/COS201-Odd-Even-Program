@@ -2,7 +2,7 @@
 using namespace std;
 
 int main() {
-    int n;
+    int num;
     bool isPrime = true;
 
     cout << "Enter a number: ";
@@ -21,10 +21,10 @@ int main() {
       }
       
       if (isPrime) {
-        cout << n << " is a prime number." << endl;
+        cout << num << " is a prime number." << endl;
       }
       else {
-        cout << n << " is not a prime number." << endl;
+        cout << num << " is not a prime number." << endl;
       }
 
       return 0;
